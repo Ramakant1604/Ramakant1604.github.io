@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My DevOps Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #050814;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 7%;
+      border-bottom: 1px solid #20283b;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 22px;
+    }
+
+    .logo {
+      color: #39e6a2;
+      font-weight: bold;
+    }
+
+    .hero {
+      min-height: 85vh;
+      display: flex;
+      align-items: center;
+      padding: 60px 7%;
+    }
+
+    .content {
+      max-width: 650px;
+    }
+
+    .status {
+      color: #39e6a2;
+      border: 1px solid #39e6a2;
+      padding: 10px 18px;
+      border-radius: 25px;
+      display: inline-block;
+      margin-bottom: 25px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 6vw, 65px);
+      margin-bottom: 20px;
+    }
+
+    h1 span {
+      background: linear-gradient(90deg, #ff668d, #48d9ee);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .intro {
+      color: #b9c1d0;
+      font-size: 19px;
+      line-height: 1.7;
+      margin-bottom: 30px;
+    }
+
+    .terminal {
+      background: #0b1221;
+      border: 1px solid #28354b;
+      padding: 25px;
+      border-radius: 12px;
+      color: #40e7a2;
+      line-height: 2;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 22px;
+      background: linear-gradient(90deg, #20d9e8, #a46aff);
+      color: #06101a;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+      margin-right: 10px;
+    }
+
+    section {
+      padding: 70px 7%;
+    }
+
+    section h2 {
+      color: #42e6a7;
+      margin-bottom: 25px;
+    }
+
+    .card {
+      background: #0b1221;
+      border: 1px solid #26334a;
+      border-radius: 12px;
+      padding: 25px;
+      margin-bottom: 18px;
+    }
+
+    .card p {
+      color: #b9c1d0;
+      line-height: 1.7;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #8994a8;
+      border-top: 1px solid #26334a;
+    }
+
+    @media(max-width: 700px) {
+      nav {
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      nav a {
+        margin: 6px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="logo">username@devops:~$</div>
+    <div>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <div class="content">
+      <div class="status">● Open to Work</div>
+
+      <h1>Hi, I'm <span>Rama Kant Tiwari</span></h1>
+
+      <p class="intro">
+        Aspiring DevOps Engineer | AWS Cloud Enthusiast
+        <br><br>
+        Passionate about Linux, Cloud Computing,
+        Automation, CI/CD and modern DevOps technologies.
+      </p>
+
+      <div class="terminal">
+        $ whoami<br>
+        Rama Kant Tiwari<br>
+        $ skills<br>
+        Linux | AWS | Git | Docker | Jenkins<br>
+        $ status<br>
+        OPEN-TO-WORK
+      </div>
+
+      <a class="btn" href="#contact">Hire Me →</a>
+      <a class="btn" href="https://www.linkedin.com/in/rama-kant-tiwari-95021258/">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+      <p>
+        I am building my career in DevOps and Cloud Computing.
+        I enjoy learning Linux, AWS, automation and deployment
+        technologies through hands-on projects.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="card">
+      <p>
+        Linux | AWS | Git | GitHub | Docker |
+        Jenkins | Kubernetes | CI/CD | Terraform
+      </p>
+      <p>Include only the technologies you can genuinely explain and use.</p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="card">
+      <h3>Project 1: AWS Cloud Infrastructure</h3>
+      <p>Describe your AWS project and add its GitHub repository link.</p>
+    </div>
+    <div class="card">
+      <h3>Project 2: CI/CD Pipeline</h3>
+      <p>Describe your automation and deployment project.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <div class="card">
+      <p>Email: ramakantiwari@gmail.com</p>
+      <p>LinkedIn: https://www.linkedin.com/in/rama-kant-tiwari-95021258/</p>
+      <p>GitHub: github.com/Ramakant1604</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Rama Kant Tiwari | Open to DevOps & Infrastructure roles
+  </footer>
+
+</body>
+</html>
