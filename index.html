@@ -1,262 +1,474 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My DevOps Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+<title>Rama Kant Tiwari | DevOps & Cloud Engineer</title>
 
-    body {
-      background: #050814;
-      color: white;
-      font-family: Arial, sans-serif;
-    }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050814;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVIGATION */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    border-bottom: 1px solid #20283b;
+    background: #050814;
+}
+
+.logo {
+    color: #39e6a2;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+}
+
+nav a:hover {
+    color: #39e6a2;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 75vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 70px 7%;
+}
+
+.content {
+    width: 100%;
+    max-width: 1000px;
+}
+
+.status {
+    color: #39e6a2;
+    border: 1px solid #39e6a2;
+    padding: 10px 18px;
+    border-radius: 25px;
+    display: inline-block;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+h1 span {
+    background: linear-gradient(90deg, #ff668d, #48d9ee);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.intro {
+    color: #b9c1d0;
+    font-size: 19px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+/* TERMINAL */
+
+.terminal {
+    background: #0b1221;
+    border: 1px solid #28354b;
+    padding: 25px;
+    border-radius: 12px;
+    color: #40e7a2;
+    line-height: 2;
+    margin-bottom: 30px;
+    max-width: 650px;
+}
+
+/* BUTTONS */
+
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 22px;
+    background: linear-gradient(90deg, #20d9e8, #a46aff);
+    color: #06101a;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    opacity: 0.85;
+}
+
+/* COMMON SECTIONS */
+
+section {
+    display: block;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 65px 30px;
+    clear: both;
+}
+
+section h2 {
+    color: #42e6a7;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.card {
+    width: 100%;
+    background: #0b1221;
+    border: 1px solid #26334a;
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    color: #42e6a7;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #b9c1d0;
+    line-height: 1.9;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.card a {
+    color: #42e6e0;
+    text-decoration: none;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #8994a8;
+    border-top: 1px solid #26334a;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
 
     nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 25px 7%;
-      border-bottom: 1px solid #20283b;
+        flex-direction: column;
+        gap: 20px;
     }
 
     nav a {
-      color: white;
-      text-decoration: none;
-      margin-left: 22px;
-    }
-
-    .logo {
-      color: #39e6a2;
-      font-weight: bold;
+        margin: 6px;
+        font-size: 14px;
     }
 
     .hero {
-      min-height: 85vh;
-      display: flex;
-      align-items: center;
-      padding: 60px 7%;
+        min-height: auto;
+        padding: 65px 7%;
     }
 
     .content {
-      max-width: 650px;
-    }
-
-    .status {
-      color: #39e6a2;
-      border: 1px solid #39e6a2;
-      padding: 10px 18px;
-      border-radius: 25px;
-      display: inline-block;
-      margin-bottom: 25px;
+        max-width: 100%;
     }
 
     h1 {
-      font-size: clamp(38px, 6vw, 65px);
-      margin-bottom: 20px;
-    }
-
-    h1 span {
-      background: linear-gradient(90deg, #ff668d, #48d9ee);
-      -webkit-background-clip: text;
-      color: transparent;
+        font-size: 40px;
     }
 
     .intro {
-      color: #b9c1d0;
-      font-size: 19px;
-      line-height: 1.7;
-      margin-bottom: 30px;
-    }
-
-    .terminal {
-      background: #0b1221;
-      border: 1px solid #28354b;
-      padding: 25px;
-      border-radius: 12px;
-      color: #40e7a2;
-      line-height: 2;
-      margin-bottom: 30px;
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 14px 22px;
-      background: linear-gradient(90deg, #20d9e8, #a46aff);
-      color: #06101a;
-      text-decoration: none;
-      border-radius: 10px;
-      font-weight: bold;
-      margin-right: 10px;
+        font-size: 16px;
     }
 
     section {
-      padding: 70px 7%;
-    }
-
-    section h2 {
-      color: #42e6a7;
-      margin-bottom: 25px;
+        padding: 45px 7%;
     }
 
     .card {
-      background: #0b1221;
-      border: 1px solid #26334a;
-      border-radius: 12px;
-      padding: 25px;
-      margin-bottom: 18px;
+        padding: 20px;
     }
 
-    .card p {
-      color: #b9c1d0;
-      line-height: 1.7;
+    .button-group {
+        gap: 10px;
     }
 
-    footer {
-      text-align: center;
-      padding: 30px;
-      color: #8994a8;
-      border-top: 1px solid #26334a;
+    .btn {
+        padding: 12px 15px;
+        font-size: 13px;
     }
+}
 
-    @media(max-width: 700px) {
-      nav {
-        flex-direction: column;
-        gap: 20px;
-      }
-
-      nav a {
-        margin: 6px;
-      }
-    }
-  </style>
+</style>
 </head>
 
 <body>
 
-  <nav>
+<!-- NAVIGATION -->
+
+<nav>
     <div class="logo">Rama@devops:~$</div>
+
     <div>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
     </div>
-  </nav>
+</nav>
 
-  <div class="hero">
+
+<!-- HERO SECTION -->
+
+<div class="hero">
+
     <div class="content">
-      <div class="status">● Open to Work</div>
 
-      <h1>Hi, I'm <span>Rama Kant Tiwari</span></h1>
+        <div class="status">● Open to Work</div>
 
-      <p class="intro">
-        Aspiring DevOps Engineer | AWS Cloud Enthusiast
-        <br><br> 
-        Passionate about Linux, Cloud Computing,
-        Automation, CI/CD and modern DevOps technologies.
-      </p>
+        <h1>
+            Hi, I'm <span>Rama Kant Tiwari</span>
+        </h1>
 
-      <div class="terminal">
-        $ whoami<br>
-        Rama Kant Tiwari<br>
-        $ skills<br>
-        Linux | AWS | Git | Docker | Jenkins<br>
-        $ status<br>
-        OPEN-TO-WORK
-      </div>
-  
-<div class="button-group">
+        <p class="intro">
+            Technical Account Manager | DevOps & AWS Cloud Engineer
 
-  <a class="btn" href="#contact">
-    Hire Me →
-  </a>
+            <br><br>
 
-<a class="btn"
-   href="./Rama-Kant-Tiwari-Resume.pdf"
-   download>
-   Download Resume ↓
-</a>
+            Passionate about Cloud Computing, Linux,
+            Infrastructure Automation, CI/CD and
+            modern DevOps technologies.
+        </p>
 
-<a class="btn"
-   href="https://www.linkedin.com/in/rama-kant-tiwari-95021258/"
-   target="_blank"
-   rel="noopener noreferrer">
-   LinkedIn ↗
-</a>
+        <div class="terminal">
+            $ whoami<br>
+            Rama Kant Tiwari<br>
+
+            $ skills<br>
+            Linux | AWS | Git | Docker | Jenkins<br>
+
+            $ status<br>
+            OPEN-TO-WORK
+        </div>
+
+        <!-- BUTTON GROUP -->
+
+        <div class="button-group">
+
+            <a class="btn" href="#contact">
+                Hire Me →
+            </a>
+
+            <a class="btn"
+               href="./Rama-Kant-Tiwari-Resume.pdf"
+               download>
+                Download Resume ↓
+            </a>
+
+            <a class="btn"
+               href="https://www.linkedin.com/in/rama-kant-tiwari-95021258/"
+               target="_blank"
+               rel="noopener noreferrer">
+                LinkedIn ↗
+            </a>
+
+        </div>
 
     </div>
-  </div>
 
-  <section id="about">
+</div>
+
+
+<!-- ABOUT ME SECTION -->
+
+<section id="about">
+
     <h2>About Me</h2>
+
     <div class="card">
-      
-    <p>
-      IT professional with 10+ years of experience across
-      Technical Account Management, Client Relationship
-      Management, IT Staffing, Technical Recruitment,
-      Vendor Management and Service Delivery.
 
-      Currently working as a Technical Account Manager
-      & DevOps Engineer at SysMind, supporting cloud
-      infrastructure and automation initiatives.
+        <p>
+            IT professional with 10+ years of experience across
+            Technical Account Management, Client Relationship
+            Management, IT Staffing, Technical Recruitment,
+            Vendor Management and Service Delivery.
+        </p>
 
-      Knowledge and practical exposure across AWS, Azure,
-      CI/CD, Jenkins, Git, GitHub, Docker, Kubernetes,
-      Terraform, Ansible and Linux.
+        <p>
+            Currently working as a Technical Account Manager
+            & DevOps Engineer at SysMind, supporting cloud
+            infrastructure and automation initiatives.
+        </p>
 
-      Also completed a concurrent nine-month DevOps
-      Engineer internship with The CloudAdvisory Oy
-      (Jan 2026–Sep 2026).
+        <p>
+            Knowledge and practical exposure across AWS, Azure,
+            CI/CD, Jenkins, Git, GitHub, Docker, Kubernetes,
+            Terraform, Ansible and Linux.
+        </p>
 
-      Actively strengthening hands-on expertise in DevOps,
-      cloud infrastructure and automation.
-    </p>
-  </div>
+        <p>
+            Also completed a concurrent nine-month DevOps
+            Engineer internship with The CloudAdvisory Oy
+            (Jan 2026–Sep 2026).
+        </p>
+
+        <p>
+            Actively strengthening hands-on expertise in DevOps,
+            cloud infrastructure and automation.
+        </p>
+
+    </div>
+
 </section>
 
-  <section id="skills">
+
+<!-- TECHNICAL SKILLS -->
+
+<section id="skills">
+
     <h2>Technical Skills</h2>
-    <div class="card">
-      <p>
-        Linux | AWS | Git | GitHub | Docker |
-        Jenkins | Kubernetes | CI/CD | Terraform
-      </p>
-      <p>Include only the technologies you can genuinely explain and use.</p>
-    </div>
-  </section>
 
-  <section id="projects">
+    <div class="card">
+
+        <p>
+            Linux | AWS | Azure | Git | GitHub |
+            Docker | Jenkins | Kubernetes |
+            CI/CD | Terraform | Ansible |
+            Prometheus | Grafana
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
     <h2>My Projects</h2>
-    <div class="card">
-      <h3>Project 1: AWS Cloud Infrastructure</h3>
-      <p>Describe your AWS project and add its GitHub repository link.</p>
-    </div>
-    <div class="card">
-      <h3>Project 2: CI/CD Pipeline</h3>
-      <p>Describe your automation and deployment project.</p>
-    </div>
-  </section>
 
-  <section id="contact">
+    <div class="card">
+
+        <h3>Project 1: Spring PetClinic Microservices</h3>
+
+        <p>
+            Deployed Spring PetClinic Microservices using
+            Docker, Docker Compose, Java, Spring Boot,
+            Prometheus and Grafana.
+        </p>
+
+        <p>
+            Worked on service discovery, containerization
+            and application monitoring.
+        </p>
+
+    </div>
+
+    <div class="card">
+
+        <h3>Project 2: AWS Cloud Infrastructure</h3>
+
+        <p>
+            Hands-on exposure to AWS infrastructure,
+            Terraform, IAM, EC2, VPC, RDS,
+            ECR and cloud automation.
+        </p>
+
+    </div>
+
+    <div class="card">
+
+        <h3>Project 3: CI/CD Automation</h3>
+
+        <p>
+            Worked with GitHub Actions, Git, Jenkins
+            and CI/CD concepts to automate
+            build and deployment workflows.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
     <h2>Contact Me</h2>
-    <div class="card">
-      <p>Email: ramakantiwari@gmail.com</p>
-      <p>LinkedIn: https://www.linkedin.com/in/rama-kant-tiwari-95021258/</p>
-      <p>GitHub: github.com/Ramakant1604</p>
-    </div>
-  </section>
 
-  <footer>
-    © 2026 Rama Kant Tiwari | Open to DevOps & Infrastructure roles 
-  </footer>
+    <div class="card">
+
+        <p>
+            Email:
+            <a href="mailto:ramakantiwari@gmail.com">
+                ramakantiwari@gmail.com
+            </a>
+        </p>
+
+        <p>
+            LinkedIn:
+            <a href="https://www.linkedin.com/in/rama-kant-tiwari-95021258/"
+               target="_blank"
+               rel="noopener noreferrer">
+                View LinkedIn Profile
+            </a>
+        </p>
+
+        <p>
+            GitHub:
+            <a href="https://github.com/Ramakant1604"
+               target="_blank"
+               rel="noopener noreferrer">
+                github.com/Ramakant1604
+            </a>
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    © 2026 Rama Kant Tiwari |
+    Open to DevOps & Infrastructure Roles
+
+</footer>
 
 </body>
 </html>
